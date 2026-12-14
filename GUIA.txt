@@ -1,0 +1,41 @@
+MI JAPONÉS - GUÍA DE INSTALACIÓN
+
+A. PUBLICAR LA APP (en la PC, una sola vez, gratis)
+1. Descomprime mi-japones.zip.
+2. Crea una cuenta en https://github.com
+3. Botón "+" > New repository. Nombre: mi-japones. Deja "Public". Create repository.
+4. Pulsa "uploading an existing file", arrastra TODOS los archivos de la carpeta y pulsa "Commit changes".
+5. Settings > Pages > Source: "Deploy from a branch". Branch: main, carpeta / (root). Save.
+6. Espera unos minutos. La dirección será https://TU-USUARIO.github.io/mi-japones/
+Lo público es solo el programa. Tus tarjetas no se suben a GitHub.
+
+B. INSTALAR EN EL CELULAR
+1. Abre esa dirección en Chrome, con internet, y espera a que cargue el formulario (unos 6 MB).
+2. Menú (tres puntos) > "Instalar app" o "Añadir a pantalla de inicio".
+3. Desde ahí funciona sin internet.
+
+C. VOZ Y TECLADO JAPONÉS
+- Voz: en Ajustes de Android busca "Texto a voz" (o "Síntesis de voz") e instala la voz japonesa de Google. Así suena también sin internet.
+- Teclado (opcional): en Gboard > Idiomas > Añadir > Japonés.
+
+D. COPIA AUTOMÁTICA EN GOOGLE DRIVE
+1. En la PC crea una hoja de cálculo nueva en Google Sheets.
+2. Extensiones > Apps Script. Borra lo que haya y pega el contenido de drive-script.gs (ábrelo con el Bloc de notas).
+3. Cambia CAMBIA-ESTA-CLAVE por una clave larga tuya. Guarda.
+4. Implementar > Nueva implementación > tipo "Aplicación web".
+   Ejecutar como: Yo. Quién tiene acceso: Cualquier usuario.
+5. Autoriza. Si aparece "Google no ha verificado esta aplicación": Configuración avanzada > Ir al proyecto (es tu propio código).
+6. Copia la URL que termina en /exec.
+7. En el celular: Mi japonés > Ajustes. Pega la URL y la clave > "Guardar y sincronizar".
+No compartas la URL ni la clave: con ambas se puede leer y cambiar tu banco.
+
+La sincronización ocurre al guardar, al terminar de estudiar y al abrir la app con internet.
+Tus tarjetas aparecen en la pestaña "Tarjetas" de la hoja. Puedes corregir textos ahí.
+Para borrar una tarjeta desde la PC, escribe true en la columna "deleted" (no elimines la fila).
+
+E. USO
+- Añadir: escribe o dibuja la palabra. Si está en el diccionario, se llenan la lectura y el acento tonal. Revisa la lectura: algunas palabras tienen varias (toca la que corresponda). La traducción la escribes tú.
+- Oraciones: elige el tipo "Oración" e indica la parte a completar (por ejemplo, は).
+- Si no tienes la copia en Drive, usa "Exportar archivo" de vez en cuando.
+
+Datos: trazos de KanjiVG (CC BY-SA 3.0); acentos de Kanjium (CC BY-SA 4.0).
